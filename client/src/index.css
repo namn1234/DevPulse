@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-darkBg text-textPrimary font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-semibold tracking-tight;
+  }
+
+  /* Custom premium scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-darkBg;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-darkCard border border-gray-800 rounded-full hover:bg-gray-700 transition-colors;
+  }
+}
+
+/* Custom premium glow effects and animations */
+.glow-card {
+  box-shadow: 0 0 15px -3px rgba(0, 212, 255, 0.1), 0 0 6px -2px rgba(0, 212, 255, 0.05);
+}
+
+.glow-card-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glow-card-hover:hover {
+  box-shadow: 0 0 20px -3px rgba(0, 212, 255, 0.2), 0 0 10px -2px rgba(0, 212, 255, 0.1);
+  border-color: rgba(0, 212, 255, 0.4);
+}
